@@ -6,10 +6,10 @@ see the [INSTALL](https://github.com/matteocorti/nagios_plugins/blob/master/chec
 
 ## Usage
     
-    check_updates 1.6.12 [https://trac.id.ethz.ch/projects/nagios_plugins]
+    check_updates 1.6.13 [https://github.com/matteocorti/check_updates]
     
-    This nagios plugin is free software, and comes with ABSOLUTELY NO WARRANTY. 
-    It may be used, redistributed and/or modified under the terms of the GNU 
+    This nagios plugin is free software, and comes with ABSOLUTELY NO WARRANTY.
+    It may be used, redistributed and/or modified under the terms of the GNU
     General Public Licence (see http://www.fsf.org/licensing/licenses/gpl.txt).
     
     Checks if RedHat or Fedora system is up-to-date
@@ -23,10 +23,12 @@ see the [INSTALL](https://github.com/matteocorti/nagios_plugins/blob/master/chec
      -V, --version
        Print version information
      --extra-opts=[section][@file]
-       Read options from an ini file. See http://nagiosplugins.org/extra-opts
+       Read options from an ini file. See https://www.monitoring-plugins.org/doc/extra-opts.html
        for usage and examples.
      --boot-check
        Check if the machine was booted with the newest kernel (default)
+     --boot-check-warning
+       Like --boot-check but state is warning instead of critical
      --no-boot-check
        do not complain if the machine was booted with an old kernel
      -w, --warning=INTEGER
