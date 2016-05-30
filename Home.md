@@ -6,7 +6,7 @@ see the [INSTALL](https://github.com/matteocorti/nagios_plugins/blob/master/chec
 
 ## Usage
     
-    check_updates 1.6.13 [https://github.com/matteocorti/check_updates]
+    check_updates 1.6.18 [https://github.com/matteocorti/check_updates]
     
     This nagios plugin is free software, and comes with ABSOLUTELY NO WARRANTY.
     It may be used, redistributed and/or modified under the terms of the GNU
