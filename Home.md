@@ -31,6 +31,8 @@ see the [INSTALL](https://github.com/matteocorti/nagios_plugins/blob/master/chec
        Like --boot-check but state is warning instead of critical
      --no-boot-check
        do not complain if the machine was booted with an old kernel
+     --clean
+       Cleans YUM/DNF caches
      -w, --warning=INTEGER
        Exit with WARNING status if more than INTEGER non-security updates are available
      -c, --critical=INTEGER
